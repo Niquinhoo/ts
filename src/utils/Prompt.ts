@@ -1,7 +1,7 @@
-import PromptSync from "prompt-sync";
+import PromptSync = require("prompt-sync");
 
 const prompt = PromptSync({ sigint: true });
 
-export function input (message: string): string {
-    return prompt(message);
-}
+export const input = (msg: string): string => {
+    return prompt(msg) as string;
+};
